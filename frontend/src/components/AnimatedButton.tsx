@@ -6,7 +6,9 @@ interface AnimatedButtonProps {
 
 const AnimatedButton = ({ onClick, text, disabled = false }: AnimatedButtonProps) => {
   return (
-    <div className="relative inline-block">
+    <div className="relative inline-block mx-3">
+      {' '}
+      {/* Adicione margem horizontal */}
       <button
         onClick={onClick}
         disabled={disabled}
